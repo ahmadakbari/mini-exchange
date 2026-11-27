@@ -7,7 +7,7 @@ async function main() {
     const filePath = path.join(__dirname, '../db', fileName);
     const sql = fs.readFileSync(filePath, 'utf8');
     await pool.query(sql);
-    console.log('Schema created');
+    console.log(`${fileName} executed`);
     await pool.end();
 }
 
